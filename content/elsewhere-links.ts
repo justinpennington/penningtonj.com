@@ -41,6 +41,12 @@ export const writingElsewhere: ElsewhereLink[] = [
     date: "2026-11-24",
   },
   {
+    title: "Six Months Was Never the Real Timeline",
+    url: "https://www.linkedin.com/pulse/six-months-never-real-timeline-justin-pennington-jkc9e",
+    outlet: "LinkedIn",
+    date: "2026-11-23",
+  },
+  {
     title: "Your Software Was Built for the Demo. Your Week Is Made of Exceptions.",
     url: "https://medium.com/@justin-pennington-infraxio/your-software-was-built-for-the-demo-your-week-is-made-of-exceptions-55ff15c9f69b",
     outlet: "Medium",
