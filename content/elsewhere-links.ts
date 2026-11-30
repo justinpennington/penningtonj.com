@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Your Team Muted the Alerts. They Were Right To.",
+    url: "https://justinpennington.substack.com/p/your-team-muted-the-alerts-they-were",
+    outlet: "Substack",
+    date: "2026-11-30",
+  },
+  {
     title: "The Small Favor That Forks Your Product",
     url: "https://medium.com/@justin-pennington-infraxio/the-small-favor-that-forks-your-product-128a1c42bf3d",
     outlet: "Medium",
