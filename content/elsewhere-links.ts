@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "No Prod Access on Day One: A Burn-In Pattern for New AI Agents and Automations",
+    url: "https://dev.to/justinpennington/no-prod-access-on-day-one-a-burn-in-pattern-for-new-ai-agents-and-automations-5e29",
+    outlet: "Dev.to",
+    date: "2026-12-01",
+  },
+  {
     title: "Your Team Muted the Alerts. They Were Right To.",
     url: "https://justinpennington.substack.com/p/your-team-muted-the-alerts-they-were",
     outlet: "Substack",
