@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Your Audit Log Isn't a History: Designing Records That Explain Their Own Changes",
+    url: "https://justinpennington.hashnode.dev/your-audit-log-isn-t-a-history-designing-records-that-explain-their-own-changes",
+    outlet: "Hashnode",
+    date: "2026-12-02",
+  },
+  {
     title: "No Prod Access on Day One: A Burn-In Pattern for New AI Agents and Automations",
     url: "https://dev.to/justinpennington/no-prod-access-on-day-one-a-burn-in-pattern-for-new-ai-agents-and-automations-5e29",
     outlet: "Dev.to",
