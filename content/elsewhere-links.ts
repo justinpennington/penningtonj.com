@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Could Your Business Run for Two Weeks Without You?",
+    url: "https://medium.com/@justin-pennington-infraxio/could-your-business-run-for-two-weeks-without-you-46e7e0dc6daa",
+    outlet: "Medium",
+    date: "2026-12-03",
+  },
+  {
     title: "Your Audit Log Isn't a History: Designing Records That Explain Their Own Changes",
     url: "https://justinpennington.hashnode.dev/your-audit-log-isn-t-a-history-designing-records-that-explain-their-own-changes",
     outlet: "Hashnode",
