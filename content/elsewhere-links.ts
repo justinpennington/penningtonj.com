@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "The Spreadsheet Next to Your CRM Is Your Real Roadmap",
+    url: "https://justinpennington.substack.com/p/the-spreadsheet-next-to-your-crm",
+    outlet: "Substack",
+    date: "2026-12-04",
+  },
+  {
     title: "Could Your Business Run for Two Weeks Without You?",
     url: "https://medium.com/@justin-pennington-infraxio/could-your-business-run-for-two-weeks-without-you-46e7e0dc6daa",
     outlet: "Medium",
