@@ -12,7 +12,7 @@ export interface Post extends PostMeta {
   content: string;
 }
 
-// Each file in content/blog is one post. The filename, without the .md extension, is the slug.
+// Posts live in content/blog, one markdown file each. The filename, without the .md extension, is the slug.
 const postsDir = path.join(process.cwd(), "content/blog");
 
 function parseFrontmatter(raw: string): {
