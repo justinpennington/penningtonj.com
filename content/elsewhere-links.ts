@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Before an AI Agent Buys From You, It Has to Read You",
+    url: "https://medium.com/@justin-pennington-infraxio/before-an-ai-agent-buys-from-you-it-has-to-read-you-a95a7ad5ec18",
+    outlet: "Medium",
+    date: "2026-12-10",
+  },
+  {
     title: "The Column Headers in Your Pipeline Are Doing the Forecasting",
     url: "https://justinpennington.hashnode.dev/the-column-headers-in-your-pipeline-are-doing-the-forecasting",
     outlet: "Hashnode",
