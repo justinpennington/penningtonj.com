@@ -438,8 +438,15 @@ export const profiles: ElsewhereLink[] = [
     date: "2026-11-06",
     note: "Speaker profile and talk: Humans That Use AI Win",
   },
+  {
+    title: "Talks.co — podcast guest profile",
+    url: "https://talks.co/justin-pennington-infraxio/",
+    outlet: "Talks.co",
+    note: "Podcast guest profile on software development and operations systems",
+  },
   { title: "Built In — Infraxio company profile", url: "https://builtin.com/company/infraxio", outlet: "Built In", date: "2026-10-21" },
   { title: "StartupBlink — Infraxio company profile", url: "https://www.startupblink.com/startup/infraxio", outlet: "StartupBlink" },
+  { title: "FLStartups — Infraxio", url: "https://flstartups.com/listings/fl-infraxio", outlet: "FLStartups" },
   { title: "Wikidata — Infraxio", url: "https://www.wikidata.org/wiki/Q141805434", outlet: "Wikidata" },
   { title: "X", url: "https://x.com/penningtonj", outlet: "X" },
   { title: "Growth7", url: "https://growth7.io/", outlet: "Growth7" },
@@ -464,5 +471,6 @@ export const profileSameAs: string[] = [
   "https://www.f6s.com/justin-pennington",
   "https://www.producthunt.com/@justinpennington",
   "https://sessionize.com/justin-pennington",
+  "https://talks.co/justin-pennington-infraxio/",
   "https://x.com/penningtonj",
 ];
