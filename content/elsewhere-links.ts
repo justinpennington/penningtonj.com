@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Agentic Ads Are Putting Unreviewed Dependencies in Your Repo",
+    url: "https://dev.to/justinpennington/agentic-ads-are-putting-unreviewed-dependencies-in-your-repo-24j3",
+    outlet: "Dev.to",
+    date: "2026-12-17",
+  },
+  {
     title: "Stop Adding Approval Gates to Fix Missing Constraints",
     url: "https://dev.to/justinpennington/stop-adding-approval-gates-to-fix-missing-constraints-17c7",
     outlet: "Dev.to",
