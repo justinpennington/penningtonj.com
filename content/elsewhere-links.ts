@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Stop Trusting the Agent's Final Summary: Build Diff-First Guardrails Instead",
+    url: "https://dev.to/justinpennington/stop-trusting-the-agents-final-summary-build-diff-first-guardrails-instead-1ek8",
+    outlet: "Dev.to",
+    date: "2026-12-22",
+  },
+  {
     title: "Stop Evaluating Business Software With Seed Data: Build a Dirty-Data Test Harness First",
     url: "https://dev.to/justinpennington/stop-evaluating-business-software-with-seed-data-build-a-dirty-data-test-harness-first-3g1i",
     outlet: "Dev.to",
