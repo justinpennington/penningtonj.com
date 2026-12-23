@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Dual-Writing Forever Is Not a Migration Strategy: How to Decommission Legacy Systems Cleanly",
+    url: "https://dev.to/justinpennington/dual-writing-forever-is-not-a-migration-strategy-how-to-decommission-legacy-systems-cleanly-2obc",
+    outlet: "Dev.to",
+    date: "2026-12-23",
+  },
+  {
     title: "Stop Trusting the Agent's Final Summary: Build Diff-First Guardrails Instead",
     url: "https://dev.to/justinpennington/stop-trusting-the-agents-final-summary-build-diff-first-guardrails-instead-1ek8",
     outlet: "Dev.to",
