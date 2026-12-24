@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "MCP Servers and Browser Agents Are Your New Shadow IT: An Engineering Checklist for AI Usage Control",
+    url: "https://dev.to/justinpennington/mcp-servers-and-browser-agents-are-your-new-shadow-it-an-engineering-checklist-for-ai-usage-control-1g94",
+    outlet: "Dev.to",
+    date: "2026-12-24",
+  },
+  {
     title: "Dual-Writing Forever Is Not a Migration Strategy: How to Decommission Legacy Systems Cleanly",
     url: "https://dev.to/justinpennington/dual-writing-forever-is-not-a-migration-strategy-how-to-decommission-legacy-systems-cleanly-2obc",
     outlet: "Dev.to",
