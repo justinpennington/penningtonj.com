@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Your Customers Can Feel Every Sync Gap in Your Stack: Designing Shared State Across Internal Tools",
+    url: "https://dev.to/justinpennington/your-customers-can-feel-every-sync-gap-in-your-stack-designing-shared-state-across-internal-tools-47fe",
+    outlet: "Dev.to",
+    date: "2026-12-25",
+  },
+  {
     title: "MCP Servers and Browser Agents Are Your New Shadow IT: An Engineering Checklist for AI Usage Control",
     url: "https://dev.to/justinpennington/mcp-servers-and-browser-agents-are-your-new-shadow-it-an-engineering-checklist-for-ai-usage-control-1g94",
     outlet: "Dev.to",
