@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "The Last 20% of Internal Software Is Not Polish: Designing for Exceptions, Cutovers, and Ownership",
+    url: "https://dev.to/justinpennington/the-last-20-of-internal-software-is-not-polish-designing-for-exceptions-cutovers-and-ownership-3ibp",
+    outlet: "Dev.to",
+    date: "2026-12-28",
+  },
+  {
     title: "Your Customers Can Feel Every Sync Gap in Your Stack: Designing Shared State Across Internal Tools",
     url: "https://dev.to/justinpennington/your-customers-can-feel-every-sync-gap-in-your-stack-designing-shared-state-across-internal-tools-47fe",
     outlet: "Dev.to",
