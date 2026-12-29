@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Compiling Is Not Correctness: Writing Verification Harnesses and Agent-Readable Runbooks for AI-Coded Software",
+    url: "https://dev.to/justinpennington/compiling-is-not-correctness-writing-verification-harnesses-and-agent-readable-runbooks-for-43ke",
+    outlet: "Dev.to",
+    date: "2026-12-29",
+  },
+  {
     title: "The Last 20% of Internal Software Is Not Polish: Designing for Exceptions, Cutovers, and Ownership",
     url: "https://dev.to/justinpennington/the-last-20-of-internal-software-is-not-polish-designing-for-exceptions-cutovers-and-ownership-3ibp",
     outlet: "Dev.to",
