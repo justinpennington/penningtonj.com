@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Stop Building Passive CRUD Apps: Event-Driven Handoffs for Internal Business Software",
+    url: "https://dev.to/justinpennington/stop-building-passive-crud-apps-event-driven-handoffs-for-internal-business-software-2pgh",
+    outlet: "Dev.to",
+    date: "2026-12-30",
+  },
+  {
     title: "Compiling Is Not Correctness: Writing Verification Harnesses and Agent-Readable Runbooks for AI-Coded Software",
     url: "https://dev.to/justinpennington/compiling-is-not-correctness-writing-verification-harnesses-and-agent-readable-runbooks-for-43ke",
     outlet: "Dev.to",
