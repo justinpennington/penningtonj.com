@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Never Let Your ERP Move Money Unilaterally: Out-of-Band Approval Gates and Off-Hours Circuit Breakers",
+    url: "https://dev.to/justinpennington/never-let-your-erp-move-money-unilaterally-out-of-band-approval-gates-and-off-hours-circuit-5gho",
+    outlet: "Dev.to",
+    date: "2026-12-31",
+  },
+  {
     title: "Stop Building Passive CRUD Apps: Event-Driven Handoffs for Internal Business Software",
     url: "https://dev.to/justinpennington/stop-building-passive-crud-apps-event-driven-handoffs-for-internal-business-software-2pgh",
     outlet: "Dev.to",
