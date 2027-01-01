@@ -15,6 +15,12 @@ export type ElsewhereLink = {
 
 export const writingElsewhere: ElsewhereLink[] = [
   {
+    title: "Your Analytics Stack Is Full of Zombie Queries: How to Audit and Prune Unused Internal Reports",
+    url: "https://dev.to/justinpennington/your-analytics-stack-is-full-of-zombie-queries-how-to-audit-and-prune-unused-internal-reports-1kfg",
+    outlet: "Dev.to",
+    date: "2027-01-01",
+  },
+  {
     title: "Never Let Your ERP Move Money Unilaterally: Out-of-Band Approval Gates and Off-Hours Circuit Breakers",
     url: "https://dev.to/justinpennington/never-let-your-erp-move-money-unilaterally-out-of-band-approval-gates-and-off-hours-circuit-5gho",
     outlet: "Dev.to",
